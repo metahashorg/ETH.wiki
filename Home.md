@@ -1,1 +1,1 @@
-Welcome to the ETH wiki!
+This page describe basic features of multi sign wallet.
